@@ -820,3 +820,103 @@ Based on the geometric and topological laws above, high-tier cultivators develop
 | **[Marrow-Washing Art]** *(洗髓術)* | Noise Flushing | Introduces high-purity integer constant streams (such as Spirit Stone essence) and high-frequency oscillation waves to continuously flush **background information noise** from the Dharmakaya's surface. | Smooths out shallow karmic fluctuations, restoring a cultivator's "clarity (SNR)" during spellcasting and reducing the risk of Qi deviation. |
 | **[Karma-Cleaving Blade]** *(斬業刀)* | Topological Surgery | Condenses higher-dimensional divine sense into a blade to directly perform geometric excision and reconstruction on **"hysteresis indentations"** in the Dharmakaya's topology (at immense cost). | Completely erases deep, cross-lifetime karmic fingerprints, resetting one's causal parameters to zero purity, though accompanied by agonizing dimensional tearing. |
 
+---
+
+## Appendix VI: Number System Topology, Modulo Mapping, and Underlying Algorithms
+
+> **Core Axiom of Number & Modulo**: In the underlying engine of *Flatlander Cultivation*, "numbers" are not mere symbols of measurement, but **fundamental geometric fields** that dictate spatial topology and material form; "modulo" is the Heavenly Dao's algorithm for **folding, boundary-constraining, and cyclically resetting** infinite magnitudes. Under modulo operations and projections, different number systems manifest radically distinct physical laws and spell effects.
+
+### I. Hierarchical Evolution of Number Systems in Quaternion Coordinates $(a, b, c, i)$
+
+The manifestation of all things is fundamentally a superimposed computation where a coordinate point $P$ transcends from discrete "integer geometry" to infinite-dimensional "transcendental logic":
+
+```
+  [Integers / Rationals: Skeleton] ──► [Imaginaries / Complexes: Phase & Torus] ──► [Irrationals: Fractals & Residuals] ──► [Quaternion Composite: Holographic Transcendence]
+     (Grid, Rigidity, Cycles)             (Rotation, Transparency, Closure)          (Jagged Edges, Jitter, Infinite Abyss)    (Complex Complement, Fixed-Point Ascension)
+
+```
+
+#### 1. Integers and Rational Numbers ($\mathbb{Z}, \mathbb{Q}$): \[Quantized Skeleton & Rigid Matter\]
+
+* **Geometric Properties**: Governs discrete grid alignment, object boundaries, and rigid collisions (`collision = true`) on the real plane $(a, b, c)$.
+
+* **Cyclic Characteristics**: The decimal expansions of rational numbers terminate or repeat periodically, manifesting in the energy grid as highly stable, predictable oscillations (such as the pure integer-constant structure of Spirit Stones, devoid of any decimal residuals).
+
+#### 2. Imaginary and Complex Numbers ($\mathbb{C}$): \[Dimensional Concealment & Phase Deflection\]
+
+* **Geometric Properties**: Introduces the orthogonal complex axis $i$ (where $i^2 = -1$), expanding flat real space into a complex plane endowed with a phase dimension: $Z = P_{\text{real}} + P_{\text{imag}} \cdot i$.
+
+* **Rotational Characteristics**: Multiplying by the imaginary unit $i$ is equivalent to executing a $90^\circ$ phase rotation ($Z' = Z \cdot i$). When coordinates rotate completely onto the imaginary axis, their material projection on the real axis drops to zero, rendering them a translucent "ghost state" immune to real-plane walls and physical obstructions.
+
+#### 3. Irrational Numbers ($\mathbb{R} \setminus \mathbb{Q}$): \[Precision Abyss & Fractal Residuals\]
+
+* **Geometric Properties**: Introduces non-divisible irrational bases $k$ (such as algebraic numbers $\sqrt{2}, \sqrt{3}$ and transcendental numbers $\pi, e$), manifesting weights as $W = a + b\sqrt{k}$.
+
+* **Non-Closing Characteristics**: The infinite, non-repeating decimals of irrational numbers leave behind an ineradicable **"precision trail"** in every frame of evolution. Macroscopically, this shatters the smoothness of the integer plane, fracturing object edges into infinitely self-similar fractal serrations and pixel jitter (aliasing).
+
+#### 4. Quaternion Composite State ($(a, b, c, i)$ Holographic Synthesis): \[Logic Aura & Ascension\]
+
+* **Geometric Properties**: Real skeletons, imaginary phases, and irrational precision superimpose simultaneously at the exact same coordinate point, working alongside the I-Ching "negative two's complement" mechanism to execute Image-Number transformations.
+
+* **High-Tier Manifestation**: Enlightened beings (such as Su Yun) can switch freely among all three—rotating into the imaginary axis when blocked by a real wall, diving into the precision abyss of irrational numbers when trapped by an imaginary array, and refining their self-awareness into a computational "Fixed Point ($f(x)=x$)," radiating a "Logic Aura" that rewrites local modulo rules.
+
+### II. Topological Characteristics of "Modulo / Modulus" Across Number Systems
+
+In mathematics and the underlying rules of *Flatlander Cultivation*, taking the modulo or norm across different number domains induces distinct structural transformations in space:
+
+| Number System | Modulo / Norm Form | Topological Structure & Spatial Behavior | Cultivation Phenomena & Law Mapping |
+| ----- | ----- | ----- | ----- |
+| **Integers (**$\mathbb{Z}$**)** | Congruence Modulo: |  |  |
+
+$P \pmod M$ | **1D Finite Cycle (Discrete Circle)**
+
+Values wrap periodically within $\{0, 1, \dots, M-1\}$, resetting to zero upon exceeding the upper bound. | **\[Kun-Eight Zero Reset\]**: In Pre-Heaven Bagua, taking "Kun-Eight as zero" and subtracting yields negative numbers whose two's complement manifests as Images; battlefield energy is bound within modular cycles and cannot expand infinitely. |
+| **Rationals (**$\mathbb{Q}$**)** | Modulo $1$ (Fractional Part):
+
+$x \bmod 1$ | **Finite-Order Cyclic Subgroup**
+
+Hops along the $[0, 1)$ circle, guaranteed to return precisely to the origin $0$ after a finite number of steps. | **Standard Formations & Periodic Artifacts**: Array operations close seamlessly after fixed celestial cycles without excess energy leakage or computational backlog. |
+| **Irrationals (**$\mathbb{R}\setminus\mathbb{Q}$**)** | Irrational Sequence Modulo:
+
+$\{n\alpha \bmod 1\}$ | **Dense Equidistribution (Never Closes)**
+
+Never returns to $0$; trajectories densely fill the $[0, 1)$ interval without ever repeating. | **\[Fractal Quake / Irrational Wind Tribulation\]**: Decimal residuals accumulate endlessly, breaking integer grid alignment and causing spatial tearing or computational overload in **\[Great Deduction Reverse\]**. |
+| **Complex / Gaussian Integers (**$\mathbb{Z}[i]$**)** | Complex Modulus & Imaginary Modulo:
+
+$\Vert{}z\Vert{} = \sqrt{a^2+b^2}$
+
+$Z \pmod{M_r + M_i i}$ | **2D Periodic Tessellation (Closed Torus)**
+
+Multiplying by a unit modulus ($\Vert{}z\Vert{}=1$) purely rotates; taking modulo over a complex lattice curls the plane into a boundaryless torus. | **\[Torus Lock / Virtual Phase Tide\]**: Spatial boundaries connect top-to-bottom and left-to-right; no matter which straight line a target takes to escape, they return to the starting point from the opposite side. |
+| **Quaternions / Extended Axes** | Higher-Dimensional Norm & Non-Commutative Constraints:
+
+$\Vert{}q\Vert{} = \sqrt{a^2+b^2+c^2+d^2}$ | **Non-Commutative Rotation Group (**$\mathrm{SU}(2)$**)**
+
+Multiplication is non-commutative ($ij \neq ji$); operation order determines final spatial orientation. | **\[Quaternion Reconstruction\]**: Spellcasting and footwork sequences are strictly non-commutative; axes $(a, b, c, i)$ must be toggled in exact chronological order to open cross-planar passages. |
+
+### III. Modulo Limits and the Law of "Overflow Inversion"
+
+The Heavenly Dao imposes physical and computational upper limits (Holographic Pixel Limits) on the numerical load of any single grid point, giving rise to two extreme laws of number-modulo mechanics:
+
+1. **Large-Number Overflow and Sign-Bit Flip**
+
+   * **Mechanism**: When localized energy continuously compresses within an integer or floating-point modulo domain and breaches the system's safe upper limit (e.g., $2^{53}-1$), the value does not become an infinite singularity; instead, it triggers a forced flip of the binary most significant bit (sign bit) from `0` to `1`.
+
+   * **Manifestation**: A positive maximum instantaneously jumps to a negative maximum—a black hole's extreme inward collapse inverts within a single frame into a white-hole-style Big Bang eruption (manifesting as the **\[Black Hole Devouring: Holographic Eruption\]** cataclysm and the **\[Sign-Bit Flip\]** counter-technique).
+
+2. **Prime Modulo Domains and "Irreversible Encryption"**
+
+   * **Mechanism**: Within integer modulo $M$, only when $M$ is a prime number $p$ does the modulo domain form a complete finite field (where every non-zero element possesses a unique multiplicative inverse); if $M$ is composite, "zero divisors" emerge, causing operations to degenerate and lose information.
+
+   * **Manifestation**: When high-tier sects construct **\[Rolling Keys / Sea-of-Consciousness Firewalls\]**, they use dynamically shifting massive primes as their modulo bases, ensuring their own divine-sense entanglement conduits remain lossless and invertible while trapping external intruders in unsolvable computational labyrinths.
+
+### IV. Quick-Reference Table of Modulo-Interference Spells
+
+| Spell Name | Manipulated Number System & Modulo | Core Operational Instruction | Combat Effect |
+| ----- | ----- | ----- | ----- |
+| **\[Kun-Eight Zero Reset\]** *(坤八歸零)* | Integer Congruence Modulo ($\bmod 8$) | `P = P % 8` | Forcibly compresses raging battlefield energy into an eight-color basic grid cycle, neutralizing excess destructive power. |
+| **\[Integer Truncation\]** *(整數截斷)* | Bitwise Right-Shift & Mask Filtering | `val >>= N` / \`(val | 0)\` |
+| **\[Imaginary Phase Step\]** *(虛部潛行)* | Complex Unit-Modulus Rotation ($\Vert{}i\Vert{}=1$) | `Z' = Z * i` | Deflects phase by $90^\circ$, zeroing out real-axis projection to bypass physical walls and attacks. |
+| **\[Torus Lock\]** *(環面鎖定)* | Gaussian Integer Complex Modulo | `Z % (M_real + M_imag * i)` | Curls regional space into a closed torus, creating a boundaryless topological prison with no exit. |
+| **\[Irrational Sawtooth\]** *(無理鋸齒)* | Injecting Non-Closing Irrational Residuals | `W = a + b * Math.sqrt(k)` | Destroys the smoothness of a target's integer grid, triggering edge fractal tearing and anti-aliasing collapse. |
+| **\[Sign-Bit Flip\]** *(符號翻轉)* | Breaching Modulo Limit to Trigger Overflow | `if (E > MAX) E = -E` | Induces an enemy's peak energy attack to breach the holographic limit, flipping its sign bit to erupt backward and destroy the caster. |
