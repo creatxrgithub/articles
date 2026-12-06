@@ -920,3 +920,83 @@ The Heavenly Dao imposes physical and computational upper limits (Holographic Pi
 | **\[Torus Lock\]** *(環面鎖定)* | Gaussian Integer Complex Modulo | `Z % (M_real + M_imag * i)` | Curls regional space into a closed torus, creating a boundaryless topological prison with no exit. |
 | **\[Irrational Sawtooth\]** *(無理鋸齒)* | Injecting Non-Closing Irrational Residuals | `W = a + b * Math.sqrt(k)` | Destroys the smoothness of a target's integer grid, triggering edge fractal tearing and anti-aliasing collapse. |
 | **\[Sign-Bit Flip\]** *(符號翻轉)* | Breaching Modulo Limit to Trigger Overflow | `if (E > MAX) E = -E` | Induces an enemy's peak energy attack to breach the holographic limit, flipping its sign bit to erupt backward and destroy the caster. |
+
+---
+
+# *Flatlander Cultivation* Appendix VII: Plane Transition, World Compensation, and Phase-Shift Traversal Addendum
+
+> **Addendum Note**: This appendix compiles earlier setting fragments that have not yet been fully expanded in the core lore, covering discontinuous energy-level transitions between planes, Ascension Tribulation infusions and exit energy taxes, star-island topologies and artificial level-stitching, cosmic collapse and space-contraction energy elevation, as well as real-imaginary energy hedging and zero-cost phase-shift traversal.
+
+## I. Inter-Plane Transitions: "Energy Buffer Zones" and "Ascension Tribulation Infusions"
+
+### 1. Discontinuous Planes and Energy Buffer Zones
+
+* **Phase Incoherence and Band-Gap Barriers**: Different energy-level planes (such as the mortal realm level and the immortal/celestial level) are not separated merely by spatial distance, but by a "phase-incoherent" buffer zone or vacuum barrier. Within this barrier, isopotential lines break apart, lacking stable spatial support and a continuous time vector.
+
+* **Energy-Level Tunneling and Traversal Risk**: Cultivators ascending to a higher energy-level plane cannot rely solely on conventional flight; instead, they must instantaneously align their oscillation frequency with the target level and undergo an overall energy-level transition. If frequency matching is incomplete, they risk information dissipation in the discontinuous transition zone due to the lack of geometric support, which requires a high state of comprehension and neutralization.
+
+### 2. "World Anemia" and Exit Energy Tax
+
+* **Side Effects of Energy Drain**: Because space is propped open by energy, if ascension merely carries energy away in one direction, the host plane may suffer thinned isopotential lines, a shrinking spatial radius, subtle shifts in physical constants, and high-energy debris left by failed ascenders accumulating into an "energy debris/obstacle belt" along the plane boundary.
+
+* **Tribulation as an Exit Energy Tax**: In terms of energy accounting, heavenly tribulations can act as an "exit tax"—reclaiming most of a cultivator's physical body and impure energy during ascension to replenish the host plane's isopotential lines, while permitting only the purest "spark of灵光 (numinous consciousness)" to depart. Secret realms or grotto-heavens can be viewed as energy siphons or buffer nodes connecting high and low planes to help stabilize the lower realm.
+
+### 3. Infusion Mechanics and Bidirectional Balance of the "Ascension Tribulation"
+
+* **Frequency Resonance Trigger**: When a cultivator in a low-energy plane reaches a critical threshold and their Dharma-body's oscillation frequency briefly enters quantum resonance with the underlying frequency of a higher-energy plane, a narrow energy-level tunnel opens between the discontinuous planes. Sensing this "low-energy noise," the higher plane automatically initiates a calibration/infusion routine.
+
+* **High-Dimensional Energy Infusion and Level Elevator**: High-dimensional energy pours down the resonant channel into the low-energy plane, manifesting at the low-dimensional material level as intense tribulation lightning and structural reweaving. The resulting column of light acts as a temporary "level elevator," where high-dimensional energy neutralizes low-dimensional rejection resistance; once the cultivator's level aligns with the upper realm and is pushed upward by buoyancy/exclusion forces, they can leap into the higher plane.
+
+* **Cross-Plane Energy Settlement and Reverse Lightning Luring**: As the Ascension Tribulation strikes downward from the upper plane into the host world, it injects energy that can balance the energy carried away during ascension in a "cross-plane energy settlement." A cultivator can also actively tune their Dharma-body's coherence to emit a "decoy signal" in phase with the celestial realm to trigger and filter the tribulation proactively.
+
+## II. Star Islands, Illegal Stitching, and "Collective Plane Ascension"
+
+### 1. Spatial Islands and "Island-Hopping Traversal"
+
+* **Archipelago Model in an Energy Ocean**: The entire starry sky can be viewed as fragments or an archipelago left behind by a plane's disintegration—stars and planets are islands where concentrated energy props up isopotential lines, while interstellar voids are regions where energy support is thin, isopotential lines nearly sever, or spatial dimensions degrade.
+
+* **Starlight Diffraction and Traversal**: Distant starlight can be understood as energy from high-energy fragments undergoing diffraction or gravitational lensing across discontinuous intervals; interstellar travel can be achieved by locating the closest matching points of isopotential lines between two islands and using compression and tunneling to perform "star-island hopping."
+
+* **Island Drift and Evaporation**: If a host plane continues to lose energy, islands may shrink and collapse, while energy-level shear and repulsion along fracture boundaries can make star systems appear to recede from one another.
+
+### 2. Artificial Energy-Level Bridging ("Illegal Stitching") and System Rejection
+
+* **Laying Channels with Constant Keys**: Using constant keys, a cultivator can establish an energy-level channel between two terrestrial planets or islands, forcing the frequencies at both ends into phase-lock so that local space becomes continuous again, forming a navigable "inter-island corridor" and a mutually supporting energy loop.
+
+* **Compatibility Challenges and Chain Reactions**: Because different planets' isopotential lines and environmental constants do not completely overlap, a constant buffer zone must be built inside the channel for smooth transition; differences in energy density and decay rates can trigger energy siphoning (cooling/contraction on the higher-energy world, thermal expansion on the lower-energy world), requiring the stitcher to act as a voltage/pressure regulator to absorb the shock.
+
+* **Plane Immunity and Collective Ascension Foreshadowing**: The system treats non-native stitched channels as foreign anomalies, unleashing void transverse shear, gravitational superposition backlash, and causal/karmic noise. If stitching reaches a large enough scale, the newly synthesized high-energy continuum in the lower plane could cross the "Ascension Tribulation" threshold, foreshadowing a star-system-wide "collective infusion."
+
+## III. Cosmic Disintegration, Negentropy Condensation, and "Energy Elevation via Space Contraction"
+
+### 1. Disintegration Big Bang and "Negentropy Condensation" Perspective
+
+* **Dimensional Phase Transition and Fragment Fingerprints**: Compared to a traditional "from nothing to something" Big Bang, an alternative interpretation views an originally high-energy, symmetric plane undergoing a phase-transition collapse due to underlying algorithm failure or energy imbalance, shattering into islands; differences in physical constants preserved across fragments then serve as clues to reconstruct the original constants.
+
+* **Non-Conspiratorial Condensation Mechanism**: Ascension and energy convergence can also be seen as a spontaneous cosmic "negentropy condensation"—gathering scattered low-denomination energy and ordered information into high-energy coherent states, with the celestial realm acting as an archive or sanctuary preserving high-energy structure and original constants, creating a strategic divergence between "stitching and rebuilding" and "elite extraction/evacuation."
+
+### 2. Origin and Destination of Energy, and the "Level-Equalization" Dilemma
+
+* **Origin and Destination of Energy**: Energy can be viewed as latent phase-transition heat and dimensional legacy released when higher dimensions collapse into lower ones; the apparent disappearance of energy occurs when isopotential lines sever and coherence is lost, degrading into random noise incapable of doing work.
+
+* **Energy-Level Heat Death and the "Cyclist" Revision**: If large-scale tribulations or stitching equalize energy levels between mortal and celestial planes, the disappearance of potential gradients would equalize time density and dissolve sharp status boundaries, but could also push the cosmos toward a uniform, gradient-free "heat death." Thus, even after equalization or reconstruction, periodic dynamic energy fluctuations and negentropic currents—akin to ocean currents or monsoons—are needed to sustain evolutionary vitality.
+
+### 3. Space Contraction for Energy Elevation and the "Chaos Singularity"
+
+* **Adiabatic Compression and Contraction Elevation**: If space is propped open by energy, withdrawing energy support from barren voids, releasing stress-locking points, or using low-energy negative pressure to pull space inward will contract and fold space, compressing energy once diluted across vast voids back into core regions and raising local background energy levels.
+
+* **Chaos Singularity and Body-Refining Phase Transition**: A singularity can be viewed as an all-frequency superposition state prior to the expansion of dimensions and displacement scalars, where "opening the heavens" corresponds to dimensional expansion and dilution, while convergence moves toward high density; "refining the form (煉形)" restructures low-efficiency carbon-based matter into a high-energy coherent state with closed-loop magnetic/energy-level confinement to restrain volatile energy.
+
+## IV. Real-Imaginary Energy Management, Equivalent Compensation, and "Zero-Cost Traversal"
+
+### 1. Distinguishing "Time Stagnation" from "Distance Vanishing"
+
+* **Time Stagnation (Zero Energy-Decay Difference)**: When an entity's energy-decay rate synchronizes and cancels out against a reference frame so that the decay difference remains identically zero, proper time stagnates, though spatial displacement does not necessarily occur.
+
+* **Distance Vanishing (Level Alignment and Axis Elimination)**: Spatial distance arises from the width of isopotential surfaces and coordinate expansion; through energy-level alignment, complex $N$-transformations, and axis elimination that bring origin and destination into coincidence on effective coordinates, distance degenerates into a non-effective projection.
+
+### 2. "Real-Imaginary Hedging" and "Zero-Cost Closed Loops"
+
+* **Equivalent Energy Compensation (Non-Destructive to Space)**: Directly withdrawing energy from the real plane causes local space to lose support and collapse; under a real-imaginary hedging scheme, as real energy $E$ at the origin shifts toward the imaginary axis, an imaginary energy field with equivalent structural support is simultaneously drawn out to maintain constant total support pressure, much like an ice cube displacing its own volume so local space does not rupture.
+
+* **Zero-Cost Spin Closed Loop**: Establishing a high-frequency "real $\to$ imaginary $\to$ real" cycle whose period is shorter than the threshold at which space registers decay differences allows traversal to complete before space can respond with collapse; after body refinement, the form can also act as a real-imaginary energy converter, with perceived time flow depending on whether the reference frame is set to the "real plane" or "total real-imaginary energy."
