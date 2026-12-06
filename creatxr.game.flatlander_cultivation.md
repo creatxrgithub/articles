@@ -1000,3 +1000,59 @@ The Heavenly Dao imposes physical and computational upper limits (Holographic Pi
 * **Equivalent Energy Compensation (Non-Destructive to Space)**: Directly withdrawing energy from the real plane causes local space to lose support and collapse; under a real-imaginary hedging scheme, as real energy $E$ at the origin shifts toward the imaginary axis, an imaginary energy field with equivalent structural support is simultaneously drawn out to maintain constant total support pressure, much like an ice cube displacing its own volume so local space does not rupture.
 
 * **Zero-Cost Spin Closed Loop**: Establishing a high-frequency "real $\to$ imaginary $\to$ real" cycle whose period is shorter than the threshold at which space registers decay differences allows traversal to complete before space can respond with collapse; after body refinement, the form can also act as a real-imaginary energy converter, with perceived time flow depending on whether the reference frame is set to the "real plane" or "total real-imaginary energy."
+
+---
+
+# *Flatlander Cultivation* Appendix VIII: Portable Space, Mustard-Seed Singularities, and Living-Entity Exclusivity
+
+> **Addendum Note**: This appendix offers topological and energy-level interpretations for "spatial rings," "mustard-seed spaces," and "pocket dimensions" common across Eastern and Western narratives, while examining "living-entity restrictions," advanced sleeve-worlds, and "Golden Core self-generated portable spaces."
+
+## I. Topological and Energy-Level Interpretations of Portable Space
+
+Beyond "locking down spatial fragments," portable spaces within the $(3+1+1)$ holographic and isopotential framework can be understood across the following layers:
+
+1. **Coordinate Folding and Hidden Axes (Scalar Convolution)**:
+
+   * Under the $(A, B, C)$ three-dimensional redundant plane and the invariant transformation $(A, B, C) \equiv (A+N, B-N, C+N)$, a spatial ring need not open a separate space outside; instead, using special materials (such as void-spirit stone), it can perform high-order convolution on the $A, B, C$ scalars within a tiny physical volume.
+
+   * Externally, displacement approaches zero (a minute point), yet internally energy props open a larger geometric scalar range, manifesting "vastness within the minute"; Western "pocket dimensions" can correspondingly be mapped to a local spatial phase shift of parameter $N$, hidden from ordinary perception due to differences in reference frame.
+
+2. **Energy-Supported Bubbles and Weight Orthogonality**:
+
+   * Since space is propped open by energy, a portable space can be viewed as a local high-energy confinement field sustained by internal formations and steady *qi*.
+
+   * A ring need not feel heavy if its internal energy spins inward and sits in phase quadrature (orthogonality) with the isopotential lines of the external gravitational field, while its aperture or interface acts as a phase converter aligning a reaching hand's local energy frequency with the interior.
+
+3. **Holographic Information Storage and "Redistribution of Existence"**:
+
+   * When an item is stored, its $ABC$-axis projections can be eliminated and encoded as complex or *qi*-state information; when retrieved, internal stored energy or divine sense props open space on the real plane to restore it.
+
+   * When executing a "Universe-in-the-Sleeve" technique, the cuff need not be a mere hole; instead, divine sense can smooth out scalar differences along the $A$ and $B$ axes and temporarily shift the energy tension supporting an object (even a mountain) into the imaginary phase, turning it into an inconspicuous singularity on the real plane, then shake out the sleeve to shift back to the real phase and re-expand space—a "redistribution of existence."
+
+4. **Neutralization Balance and Golden Core Self-Generated Portable Space**:
+
+   * A portable space remains stable through neutralization balance between internal energy and spatial tension; if damaged and thrown out of balance, energy release can trigger collapse or rupture.
+
+   * Following the "Golden Core as Singularity" deduction, a high-level Golden Core can serve as a "self-generated portable space" capable of holding vast or even cosmic-scale information and energy structures, with consciousness observing evolution from within.
+
+## II. Physical Logic of "Living-Entity Restrictions" and Cross-Narrative Differences
+
+Limitations on storing living beings in portable spaces across Eastern and Western fiction involve tensions between dynamic decay and subjective reference frames:
+
+1. **Living Beings as Dynamic Decay Sources**:
+
+   * Inanimate objects (artifacts, elixirs) have relatively steady energy states and are nearly static in convolved coordinates ($\frac{dE}{dt} \approx 0$), making axis elimination, storage, and restoration more straightforward.
+
+   * Living beings continuously exchange energy and decay, generating ongoing energy-level fluctuations inside a narrow, energy-propped space; if formation computation is insufficient to offset these disturbances, spatial collapse, distorted time perception, or neurological breakdown may occur.
+
+2. **Self-Coordinates and Spatial Exclusivity**:
+
+   * Spatial perception depends on a reference frame. Inanimate objects lack a subjective reference frame and are readily governed by container rules; living beings possess spontaneous energy fields and self-awareness, so compressing them into a singular space can cause curvature and reference-frame clashes.
+
+   * In Eastern narratives, "spirit-beast pouches" often use level-aligning formations so a beast's respiration resonates with the interior, while "spirit-capturing gourds" lean toward forced frequency down-shifting or assimilative energy restructuring; Western narratives more often emphasize physical displacement across planes and living beings' reliance on air, gravity, and steady time flow, leading to suffocation or disorientation if such parameters are absent.
+
+3. **Advanced Sleeve-Worlds and the Limit of "Cannot Hold Someone Stronger"**:
+
+   * Basic inanimate rings focus on static scalar formatting, and intermediate greenhouses or beast pouches focus on simulating environmental isopotential lines to counter decay; at a higher level, using neutralization force to supply a holographic reference frame can let a living person enter as if into an expansive isopotential realm, experiencing a field formed by consciousness and *qi* rather than a cramped box.
+
+   * Inability to hold an entity stronger than the container's limit stems from energy exceeding confinement capacity: upon entry, the intruder's isopotential lines can tear open the portable space, causing spatial overflow and detonation.
