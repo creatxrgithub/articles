@@ -1003,56 +1003,56 @@ The Heavenly Dao imposes physical and computational upper limits (Holographic Pi
 
 ---
 
-# *Flatlander Cultivation* Appendix VIII: Portable Space, Mustard-Seed Singularities, and Living-Entity Exclusivity
+# Appendix VIII: Portable Spaces, Axial Convolution, and Living-Entity Exclusivity
 
-> **Addendum Note**: This appendix offers topological and energy-level interpretations for "spatial rings," "mustard-seed spaces," and "pocket dimensions" common across Eastern and Western narratives, while examining "living-entity restrictions," advanced sleeve-worlds, and "Golden Core self-generated portable spaces."
+> **Core Spatial Axiom**: Spatial volume and perceived distance are illusions propped open by energy density and metric distribution. A portable space (such as a spatial ring, *芥子* / Mustard-Seed Space, or pocket dimension) does not carve out an external void; rather, it manipulates scalar convolution, phase rotation, or information-state compression within a tiny physical footprint.
 
-## I. Topological and Energy-Level Interpretations of Portable Space
+---
 
-Beyond "locking down spatial fragments," portable spaces within the $(3+1+1)$ holographic and isopotential framework can be understood across the following layers:
+## I. Three Physical Tiers of Portable Space
 
-1. **Coordinate Folding and Hidden Axes (Scalar Convolution)**:
+### 1. Coordinate Folding and Hidden Axes: Scalar Convolution
+Within the redundant planar coordinate system $(A, B, C)$ governed by the gauge-fixing minimization $\min(|A+N| + |B-N| + |C+N|)$, a spatial ring does not open a separate world outside; instead, using specialized materials (such as void-spirit stone / *空靈石* or *須彌砂*), it performs **high-order scalar convolution** across the $(A, B, C)$ axes within a minuscule physical volume:
+* **Microscopic in appearance, vast internally ("其微無內")**: Externally in $(X, Y)$ coordinates, its displacement occupies near-zero space; internally under its convolved $(A, B, C)$ logic and phase parameter $N$, it holds a much larger effective scalar domain.
+* **Gauge translation**: A Western "pocket dimension" is often loosely described as a portal to another dimension, whereas in this model it corresponds to a **local $N$-value phase shift**—it is already co-located here, hidden from ordinary reference frames by a phase offset.
 
-   * Under the $(A, B, C)$ three-dimensional redundant plane and the invariant transformation $(A, B, C) \equiv (A+N, B-N, C+N)$, a spatial ring need not open a separate space outside; instead, using special materials (such as void-spirit stone), it can perform high-order convolution on the $A, B, C$ scalars within a tiny physical volume.
+### 2. Energy-Supported Bubbles: Local Potential Maintenance
+Because space is propped open by energy, a portable space functions as a **high-energy confinement bubble** stabilized by etched array patterns supplying steady *qi* / potential:
+* **Orthogonal spin and zero added weight**: If the internal energy circulates in an **inward self-spin** whose isopotential lines are phase-orthogonal (perpendicular) to the external gravitational potential field, picking up the ring does not feel like carrying a heavy world.
+* **Phase-converting aperture**: The ring's opening acts as a **phase transducer**, temporarily shifting an entering object's or hand's frequency into alignment with the internal domain. When the ring shatters, that containment balance breaks and stored energy vents outward as a collapse or explosion.
 
-   * Externally, displacement approaches zero (a minute point), yet internally energy props open a larger geometric scalar range, manifesting "vastness within the minute"; Western "pocket dimensions" can correspondingly be mapped to a local spatial phase shift of parameter $N$, hidden from ordinary perception due to differences in reference frame.
+### 3. Holographic Backup: Information-State Storage
+Extending the "golden core as singularity" principle, a spatial ring can be viewed as an **information-state buffer**:
+* **Encode and reconstruct**: When an item enters, its $(A, B, C)$ coordinates are collapsed/eliminated into complex *qi* data and stored using internal or mental-sense energy; when retrieved, those parameters are re-expanded onto the real plane.
+* **Phase-shifted redistribution**: At a higher level—such as a grandmaster's "sleeve universe" (*乾坤袖*)—space is not hollowed out; rather, scalar differences across axes are flattened and the energy tension supporting a mountain or object is shifted into an **imaginary phase**, then restored to the real phase upon release.
 
-2. **Energy-Supported Bubbles and Weight Orthogonality**:
+---
 
-   * Since space is propped open by energy, a portable space can be viewed as a local high-energy confinement field sustained by internal formations and steady *qi*.
+## II. Why Ordinary Portable Spaces Exclude Living Beings
 
-   * A ring need not feel heavy if its internal energy spins inward and sits in phase quadrature (orthogonality) with the isopotential lines of the external gravitational field, while its aperture or interface acts as a phase converter aligning a reaching hand's local energy frequency with the interior.
+The classic distinction in fiction over whether a portable space can hold living creatures stems from **dynamic decay and reference-frame conflict**:
 
-3. **Holographic Information Storage and "Redistribution of Existence"**:
+1. **Living beings are dynamic decay sources ($\frac{dE}{dt} \neq 0$)**: Inanimate artifacts or pills are relatively static ($dE/dt \approx 0$) and easily compressed into static data blocks. Living creatures continuously exchange energy and exhibit decay gradients, generating ongoing potential fluctuations that disrupt a static containment balance if the array lacks sufficient compute/stabilization capacity—causing spatial collapse or severe time-perception distortion.
+2. **Self-referential coordinates vs. spatial exclusivity**: Spatial perception depends on a reference frame. Inanimate objects lack a subjective reference frame and passively accept the container's rules; living beings carry an active energy field and **self-awareness (an independent reference frame)**. Forcing a strong self-field into a tightly compressed singularity space creates curvature and phase friction (in Western pocket-dimension tropes, suffocation or madness from lacking a stable, continuous frame).
+3. **Why you cannot store someone stronger than yourself**: If an entrant's energy intensity exceeds the container's confinement limit, their isopotential lines will tear open the space upon entry, causing **spatial overflow (detonation)**.
 
-   * When an item is stored, its $ABC$-axis projections can be eliminated and encoded as complex or *qi*-state information; when retrieved, internal stored energy or divine sense props open space on the real plane to restore it.
+---
 
-   * When executing a "Universe-in-the-Sleeve" technique, the cuff need not be a mere hole; instead, divine sense can smooth out scalar differences along the $A$ and $B$ axes and temporarily shift the energy tension supporting an object (even a mountain) into the imaginary phase, turning it into an inconspicuous singularity on the real plane, then shake out the sleeve to shift back to the real phase and re-expand space—a "redistribution of existence."
+## III. Three Tiers of Portable Space Architecture
 
-4. **Neutralization Balance and Golden Core Self-Generated Portable Space**:
+| Tier | Archetype & Examples | Core Mechanism | Living-Entity & Energy Behavior |
+| :--- | :--- | :--- | :--- |
+| **Tier I: Static Containment** | Standard Spatial Rings, *乾坤袋* (Static) | Scalar convolution & phase-orthogonal spin for $dE/dt \approx 0$ objects | Rejects or ruptures under active living decay sources and high-energy entrants |
+| **Tier II: Holographic Mimicry** | Spirit-Beast Bags, *袖裡乾坤* (Holographic) | Simulates local isopotential lines, time flow, and a holographic reference frame | Allows compatible lifeforms or disciples to coexist without immediate frame collapse |
+| **Tier III: Active Refining Furnace** | *煉妖壺* (Demon-Refining Pot), Purple-Gold Gourds | Acts as a high-load hardware compiler/forge that locks phase, strips self-reference, and recompiles matter | Captures living foes/beasts and refines them into pure constant blocks or elixirs |
 
-   * A portable space remains stable through neutralization balance between internal energy and spatial tension; if damaged and thrown out of balance, energy release can trigger collapse or rupture.
+---
 
-   * Following the "Golden Core as Singularity" deduction, a high-level Golden Core can serve as a "self-generated portable space" capable of holding vast or even cosmic-scale information and energy structures, with consciousness observing evolution from within.
+## IV. "Capture and Refine" (*收入以煉化*): The Furnace & Compiler Mechanism
 
-## II. Physical Logic of "Living-Entity Restrictions" and Cross-Narrative Differences
+Unlike storage rings designed to **preserve** objects intact, traditional refining artifacts—such as spirit-capturing gourds (*收妖葫蘆*) or demon-refining cauldrons (*煉妖壺*)—are designed to **overwrite, strip, and recompile** targets:
 
-Limitations on storing living beings in portable spaces across Eastern and Western fiction involve tensions between dynamic decay and subjective reference frames:
-
-1. **Living Beings as Dynamic Decay Sources**:
-
-   * Inanimate objects (artifacts, elixirs) have relatively steady energy states and are nearly static in convolved coordinates ($\frac{dE}{dt} \approx 0$), making axis elimination, storage, and restoration more straightforward.
-
-   * Living beings continuously exchange energy and decay, generating ongoing energy-level fluctuations inside a narrow, energy-propped space; if formation computation is insufficient to offset these disturbances, spatial collapse, distorted time perception, or neurological breakdown may occur.
-
-2. **Self-Coordinates and Spatial Exclusivity**:
-
-   * Spatial perception depends on a reference frame. Inanimate objects lack a subjective reference frame and are readily governed by container rules; living beings possess spontaneous energy fields and self-awareness, so compressing them into a singular space can cause curvature and reference-frame clashes.
-
-   * In Eastern narratives, "spirit-beast pouches" often use level-aligning formations so a beast's respiration resonates with the interior, while "spirit-capturing gourds" lean toward forced frequency down-shifting or assimilative energy restructuring; Western narratives more often emphasize physical displacement across planes and living beings' reliance on air, gravity, and steady time flow, leading to suffocation or disorientation if such parameters are absent.
-
-3. **Advanced Sleeve-Worlds and the Limit of "Cannot Hold Someone Stronger"**:
-
-   * Basic inanimate rings focus on static scalar formatting, and intermediate greenhouses or beast pouches focus on simulating environmental isopotential lines to counter decay; at a higher level, using neutralization force to supply a holographic reference frame can let a living person enter as if into an expansive isopotential realm, experiencing a field formed by consciousness and *qi* rather than a cramped box.
-
-   * Inability to hold an entity stronger than the container's limit stems from energy exceeding confinement capacity: upon entry, the intruder's isopotential lines can tear open the portable space, causing spatial overflow and detonation.
+1. **Forced Phase Lock & Axis Suppression**: Upon entry through the gourd's mouth (phase-transducing throat), internal arrays impose a lock akin to phase freezing or modular clamping, severing external energy replenishment and freezing internal time-venting dynamics so a living target cannot maintain an autonomous reference frame.
+2. **High-Frequency Deconstruction ("Dissolving into Pus/Slurry")**: Coherent high-frequency waves (analogous to *Metal* and *Fire* parameter tuning) break down ordered biological and structural coherence, reducing complex tissue and materials into a high-entropy, homogeneous low-level scalar fluid ("slurry").
+3. **Self-Reference Truncation**: Continuous precision/bit truncation strips away the target's self-referential coordinate anchor and consciousness coherence so it cannot resist re-encoding.
+4. **Recompilation into Pure Constants ("Feeding the Furnace with the Foe")**: Rather than wasting the target's energy, the array recompiles the deconstructed stream along etched algorithm patterns into **high-purity constant crystals (pills/essence)**—while using the target's own resisted energy to offset containment pressure and power the refining cycle itself.
